@@ -1,7 +1,7 @@
 ### Get Schedule Documents
 
 #### Response Payload
-1. Route ID Specified
+Route ID Specified
 ```
 { routeAbbr: '1',
   label: 'Rt 1: Pontiac  - Dhu Varren',
@@ -13,7 +13,7 @@
   modified: '2015-01-14T09:46:11.127' }
 ```
 
-2. No route ID specified
+No route ID specified
 ```
 [{ routeAbbr: '1',
   label: 'Rt 1: Pontiac  - Dhu Varren',
@@ -45,15 +45,14 @@
 
 #### Response Payload
 
-1. Route ID specified
+Route ID specified
 ```
 { routeOffsetID: 1,
     routeAbbr: '1',
     name: 'Pontiac - Dhu Varren' }
 ```
-OR 
 
-2. No route ID specified
+No route ID specified
 ```
 [{ routeOffsetID: 1,
     routeAbbr: '1',
@@ -63,7 +62,7 @@ OR
 ### Get Bus Locations
 
 #### Response Payload
-
+```
 [{ Id: '50489705',
     routeAbbr: '6',
     adherence: -3,
@@ -76,3 +75,4 @@ OR
     timePointAltName: 'N - Briarwood Cir at MC Sports',
     crossingTime: '5:42 PM',
     timePointStopID: '2762' }]
+```

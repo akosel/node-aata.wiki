@@ -25,11 +25,27 @@ No route ID specified
   modified: '2015-01-14T09:46:11.127' }, ...]
 ```
 
+### Get Stop Timepoints
+
+#### Response Payload
+```
+[{ stopID: '1027',
+    abbreviation: '1',
+    name: 'N- Beakes St. west of Summit St.',
+    description: '',
+    sequence: 28,
+    isTimePoint: true,
+    directionID: 1,
+    directionName: 'To Downtown',
+    lattitude: '42286874',
+    longitude: '-83743942' }, ...]
+```
+
 ### Get Stops on Route
 
 #### Response Payload
 ```
-[ { stopID: '1105',
+[{ stopID: '1105',
     abbreviation: '1',
     name: 'W- Fifth Ave south of Huron',
     description: '',
@@ -38,7 +54,7 @@ No route ID specified
     directionID: 1,
     directionName: 'To Downtown',
     lattitude: '42281063',
-    longitude: '-83746110' }]
+    longitude: '-83746110' }, ...]
 ```
 
 ### Get Route Names
@@ -74,5 +90,5 @@ No route ID specified
     timePointName: 'Briarwood Mall - MC Sports',
     timePointAltName: 'N - Briarwood Cir at MC Sports',
     crossingTime: '5:42 PM',
-    timePointStopID: '2762' }]
+    timePointStopID: '2762' }, ...]
 ```
